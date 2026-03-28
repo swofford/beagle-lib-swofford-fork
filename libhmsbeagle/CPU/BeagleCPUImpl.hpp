@@ -1341,7 +1341,7 @@ int BeagleCPUImpl<BEAGLE_CPU_GENERIC>::updatePrePartials(const int *operations,
 ////                                    categoryRatesIndex, stateFrequenciesIndex,
 ////                                    cumulativeScaleIndices, count, outFirstDerivative,
 ////                                    outDiagonalSecondDerivative, 0, kPatternCount);
-//    fprintf(stderr, "Depricated");
+//    fprintf(stderr, "Deprecated");
 //    return 0;
 //}
 
