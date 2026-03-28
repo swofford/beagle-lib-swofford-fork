@@ -1859,7 +1859,7 @@ int beagleCalculateEdgeDerivative(int instance, const int *postBufferIndices, co
                                   const int categoryWeightsIndex, const int categoryRatesIndex,
                                   const int stateFrequenciesIndex, const int *cumulativeScaleIndices, int count,
                                   double *outFirstDerivative, double *outDiagonalSecondDerivative) {
-    fprintf(stderr, "Depricated");
+    fprintf(stderr, "Deprecated");
     return BEAGLE_ERROR_NO_IMPLEMENTATION;
 }
 
